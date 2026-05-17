@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/pm-mastery/sw.js', { scope: '/pm-mastery/' })})}
